@@ -37,7 +37,7 @@ def h(path, algo):
 
 
 def q(s):
-    return json.dumps(s)  # TOML basic strings are JSON-compatible for our content
+    return json.dumps(s, ensure_ascii=False)  # TOML basic strings; keep emoji etc. as UTF-8, not \u surrogates
 
 
 def write_meta(folder, slug, name, filename, side, url, sha512, project_id, version_id):

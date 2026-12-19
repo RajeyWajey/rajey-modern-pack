@@ -2952,7 +2952,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "8147403c8a8d32af561e27b1bafe73bcaedcd00b79d109648099ee84e22dba2f"
+hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
 
 [[files]]
@@ -3142,7 +3142,7 @@ metafile = true
 
 [[files]]
 file = "mods/owo-lib.pw.toml"
-hash = "bd206f6d20276b512533c79e3e40c4d9b5bef75d23c368197c867f6b967ed744"
+hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
 metafile = true
 
 [[files]]
@@ -3446,7 +3446,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/bare-bones-x-farmers-delight.pw.toml"
-hash = "03dcfd4745374a5bf82020ffa393d736b4307199fb58e2a8c45a76f6b5517875"
+hash = "924e03511eb8541bbb6b7a9a90b8970c5c94e637cc305e4c9fef823dcf8d2dfb"
 metafile = true
 
 [[files]]
