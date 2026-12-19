@@ -1,0 +1,18 @@
+name = "Voxy extra: Fog"
+filename = "voxyfog-1.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/lrtCTD1d/versions/rpcyXCcP/voxyfog-1.1.1.jar"
+hash-format = "sha512"
+hash = "4e718b2b0fdfce77cdf3ef1833436d86d2bb0077a91c9bd8f49e2f76367b9c5b8acfa8baccc012eab8136fb92fc1aabf03f409bb0acbf535a0cc98497901e859"
+
+[option]
+optional = true
+default = false
+description = "Optional extra for Voxy: better distant fog. Needs all three Voxy boxes."
+
+[update]
+[update.modrinth]
+mod-id = "lrtCTD1d"
+version = "rpcyXCcP"

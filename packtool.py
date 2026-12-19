@@ -48,6 +48,10 @@ def write_meta(folder, slug, name, filename, side, url, sha512, project_id, vers
            f"[download]\nurl = {q(url)}\nhash-format = \"sha512\"\nhash = {q(sha512)}\n\n"
            f"[update]\n[update.modrinth]\nmod-id = {q(project_id)}\nversion = {q(version_id)}\n")
     p = os.path.join(ROOT, folder, slug + ".pw.toml")
+    if os.path.exists(p):  # keep the player-choice settings when a mod is updated
+        old = re.search(r"^\[option\]\n(?:(?!\[).*\n?)*", open(p, encoding="utf-8").read(), re.M)
+        if old:
+            txt = txt.replace("[update]\n", old.group(0).rstrip() + "\n\n[update]\n", 1)
     with open(p, "w", newline="\n", encoding="utf-8") as f:
         f.write(txt)
     return p
@@ -80,7 +84,13 @@ def refresh():
                 e += "metafile = true\n"
             if rel == "options.txt":
                 e += "preserve = true\n"
-            entries.append((rel, e))
+            # player-choice mods go last, ordered by name, so the tick-box list reads well
+            opt = ""
+            if fn.endswith(".pw.toml"):
+                t = open(os.path.join(dp, fn), encoding="utf-8").read()
+                if re.search(r"^optional = true", t, re.M):
+                    opt = re.search(r'^name = "(.*)"$', t, re.M)[1]
+            entries.append(((opt, rel), e))
     entries.sort()
     idx = 'hash-format = "sha256"\n\n' + "\n".join(e for _, e in entries)
     with open(os.path.join(ROOT, "index.toml"), "w", newline="\n", encoding="utf-8") as f:
