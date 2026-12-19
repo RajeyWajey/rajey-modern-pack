@@ -3131,6 +3131,10 @@ hash = "f14af422c1c8e8588005186c59eefb0a534cd98a0dfe4c61fd63dcb8847cb0d8"
 metafile = true
 
 [[files]]
+file = "mods/rajey-chainfix-1.0.0.jar"
+hash = "82b26c71f09556997d415e999384ab0526185f3620fa304099ea409ba5bfe53c"
+
+[[files]]
 file = "mods/ranged-weapon-api.pw.toml"
 hash = "0a7c847cf1bacf6b9756f348a05271c6ff57fad00d1f9d2991ea302f8453340b"
 metafile = true
