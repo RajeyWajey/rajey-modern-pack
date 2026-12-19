@@ -2901,6 +2901,11 @@ hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
 metafile = true
 
 [[files]]
+file = "mods/goety.pw.toml"
+hash = "72eadea7f9d3ef283bc54aea6292c59fb6975971cb1c3df6b5731b3ae830fc43"
+metafile = true
+
+[[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
@@ -3081,6 +3086,11 @@ hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "6f44c162ccc69ff1ed1af3097f876369c13781434837a9d29d02a33dbf9920ee"
+metafile = true
+
+[[files]]
 file = "mods/moonlight.pw.toml"
 hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
@@ -3133,6 +3143,11 @@ metafile = true
 [[files]]
 file = "mods/notenoughcrashes.pw.toml"
 hash = "09ba6db54e6f13fafa1e12a9adcd83db9137617d631288579f520ab11b4bfe9a"
+metafile = true
+
+[[files]]
+file = "mods/occultism.pw.toml"
+hash = "8c23e63e94bb05069e27518d72d9671782892fe284f19a250b825e7bafb9d37f"
 metafile = true
 
 [[files]]
@@ -3286,6 +3301,11 @@ hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
 metafile = true
 
 [[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
@@ -3328,6 +3348,16 @@ metafile = true
 [[files]]
 file = "mods/ssrd.pw.toml"
 hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
+metafile = true
+
+[[files]]
+file = "mods/star-wars-planet-stellaris.pw.toml"
+hash = "b07c11ee4bdb9ca67fbce7c1ab0a02480781b8cd81c52087705cf397ac16f099"
+metafile = true
+
+[[files]]
+file = "mods/starwars-bb.pw.toml"
+hash = "29896193aa840988fe6afc7b61853e30740de235afe9597e99bba5b5a2706fe9"
 metafile = true
 
 [[files]]
@@ -3378,6 +3408,11 @@ metafile = true
 [[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
+metafile = true
+
+[[files]]
+file = "mods/trek.pw.toml"
+hash = "856519bd5d0f0736c86a2ebbc833b8499075be4b1d6613988f4e5104ba2d9a32"
 metafile = true
 
 [[files]]
