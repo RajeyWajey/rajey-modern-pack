@@ -12,7 +12,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Create, tech & automation, airships, RP
 
 If Prism says the Java version is wrong, click **Download Java** (or Settings → Java → Auto-detect / Download) and pick Java 21.
 
-Give it at least 8 GB of RAM (already set). After that, every launch checks for updates automatically,
+It uses up to 10 GB of RAM (already set; lower it to 8 GB in the instance settings on a 16 GB PC). After that, every launch checks for updates automatically,
 so you never have to download anything again by hand.
 
 ## For the pack owner: changing mods
