@@ -1209,8 +1209,8 @@ file = "config/jei/world/local/New_World/bookmarks.json"
 hash = "88450320f70b7598b4d919e2df6685c5ee268ed6369c5892ec82303dec8ef2c1"
 
 [[files]]
-file = "config/keybindsgaloreplus_config.properties"
-hash = "7f2276b30ce74da2bde2e1f22560398bca31bcaeb337e329fdfc87e179427fd9"
+file = "config/keybindsgalore.properties"
+hash = "880378ce7b6acf65feecebb2ace767da46d001eb1c9682c1fe84da1b1c0e1ad0"
 
 [[files]]
 file = "config/konkrete/locals/de_de.local"
@@ -1623,6 +1623,14 @@ hash = "26871c8f5fbc2d1b9fbb3836d78d33346663d739ebe752168a66a7707d3e7c46"
 [[files]]
 file = "config/suppsquared-common.toml"
 hash = "a3440b61fdcd1dabfd525863005b3da7b281aab793a9a15ffa94d69b34f46449"
+
+[[files]]
+file = "config/swbb-client.properties"
+hash = "893d7f5ee1c66619804524988ae0072c34769fcca34bcf3e3d77295dcd532e6b"
+
+[[files]]
+file = "config/swbb.properties"
+hash = "6131d3a347e25f73306d722a72a32b0405502c5672efae7501b1b4a37a44d71a"
 
 [[files]]
 file = "config/tectonic.json"
@@ -2389,6 +2397,10 @@ hash = "ae1b6453c7398ee704bb11888de157b612fb1d3e79eb1f18c9b6d79b7e48e0a9"
 metafile = true
 
 [[files]]
+file = "mods/ars_elemental-1.21.1-0.7.12.4.jar"
+hash = "558f02908198666a19b5d9e026e53804a111fb9ed8066c4af04cb10826fc349a"
+
+[[files]]
 file = "mods/arsenal-rpg-series.pw.toml"
 hash = "4dd0f3a3980d883254e550b4d98aa9f13dae45a8113e67565ff62786e0172c12"
 metafile = true
@@ -2821,6 +2833,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/keybindsgalore-plus-hvb007.pw.toml"
+hash = "07842bae8d1da4598675cdee1adaa4ebe2ec5955d0e8a781ae1de5cbaa51e9fa"
 metafile = true
 
 [[files]]
