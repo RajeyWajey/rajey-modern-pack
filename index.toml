@@ -3323,6 +3323,11 @@ hash = "f032b6fd1e8892b560c0eb1e578f9fd201fede6f70e5f62aa11ab978def50e64"
 metafile = true
 
 [[files]]
+file = "mods/voxy-server-side.pw.toml"
+hash = "c243fb77ee0f7572498d383ec733b90bacec4ea7c83da36f448697e04dd811d8"
+metafile = true
+
+[[files]]
 file = "mods/voxy.pw.toml"
 hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
 metafile = true
