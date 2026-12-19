@@ -3351,11 +3351,6 @@ hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
 metafile = true
 
 [[files]]
-file = "mods/star-wars-planet-stellaris.pw.toml"
-hash = "b07c11ee4bdb9ca67fbce7c1ab0a02480781b8cd81c52087705cf397ac16f099"
-metafile = true
-
-[[files]]
 file = "mods/starwars-bb.pw.toml"
 hash = "29896193aa840988fe6afc7b61853e30740de235afe9597e99bba5b5a2706fe9"
 metafile = true
