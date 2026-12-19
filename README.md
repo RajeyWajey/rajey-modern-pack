@@ -10,6 +10,8 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Create, Cobblemon & Airships.
 4. Launch it. A window downloads all the mods (about 800 MB the first time), then the game starts.
 5. Multiplayer → Add Server → the address you were sent.
 
+If Prism says the Java version is wrong, click **Download Java** (or Settings → Java → Auto-detect / Download) and pick Java 21.
+
 Give it at least 8 GB of RAM (already set). After that, every launch checks for updates automatically,
 so you never have to download anything again by hand.
 
