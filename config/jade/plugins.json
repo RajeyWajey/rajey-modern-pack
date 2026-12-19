@@ -73,14 +73,6 @@
   "oritech": {
     "machine_core_controller": true
   },
-  "cobblemonintegrations": {
-    "healer": true,
-    "campfire_pot": true,
-    "fossil_analyzer": true,
-    "tm_machine": true,
-    "pokemon_entity": true,
-    "berry_bush": true
-  },
   "immersiveengineering": {
     "multiblock_icon": true
   },
