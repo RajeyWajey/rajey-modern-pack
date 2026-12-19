@@ -1,0 +1,13 @@
+name = "Star Wars: Blood & Beskar"
+filename = "swbb-neoforge-1.21.1-1.9.9-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QBIRprUu/versions/3qqs9x7C/swbb-neoforge-1.21.1-1.9.9-beta.jar"
+hash-format = "sha512"
+hash = "de02af47a8ae2ca251855890f18936ddb7c7c54146d517a639f72983c7325a7ef9c4031789e7d9921ddcfb8caa232fb57a16f233179257a7f8ae2776069d2fac"
+
+[update]
+[update.modrinth]
+mod-id = "QBIRprUu"
+version = "3qqs9x7C"

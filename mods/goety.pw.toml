@@ -1,0 +1,13 @@
+name = "Goety - The Dark Arts"
+filename = "goety-3.2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4ZVIxU8x/versions/YNBv1t4g/goety-3.2.4.jar"
+hash-format = "sha512"
+hash = "eeb1bc65ed0c28ab4108b2e1cf6e8ac8c0d3ccdd43163b0af6908782efd3894a9fd87044ad38ed6ff4edd73aea2ff5fd81162868723db34c0fd4c3882435cc74"
+
+[update]
+[update.modrinth]
+mod-id = "4ZVIxU8x"
+version = "YNBv1t4g"
