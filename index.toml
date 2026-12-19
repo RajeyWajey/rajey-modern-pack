@@ -2952,7 +2952,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
+hash = "ff375be7872d66a122e8fbeefe58b2fa75f22c633af16b8f4d25d8563acb5a51"
 metafile = true
 
 [[files]]
@@ -3142,7 +3142,7 @@ metafile = true
 
 [[files]]
 file = "mods/owo-lib.pw.toml"
-hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
+hash = "3bd600196a6bcdbd78f38eb89ed0c546830fd31b99cf00d605769aef0ac63cc7"
 metafile = true
 
 [[files]]

@@ -41,6 +41,8 @@ def q(s):
 
 
 def write_meta(folder, slug, name, filename, side, url, sha512, project_id, version_id):
+    # packwiz-installer's TOML reader rejects emoji, so keep display names plain ASCII
+    name = re.sub(r"\s+", " ", name.encode("ascii", "ignore").decode()).strip() or slug
     os.makedirs(os.path.join(ROOT, folder), exist_ok=True)
     txt = (f"name = {q(name)}\nfilename = {q(filename)}\nside = {q(side)}\n\n"
            f"[download]\nurl = {q(url)}\nhash-format = \"sha512\"\nhash = {q(sha512)}\n\n"
