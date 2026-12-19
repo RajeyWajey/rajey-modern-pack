@@ -142,6 +142,9 @@ def cmd_update(names):
             continue
         if not m["mod-id"]:
             continue
+        if re.search(r"^pin = true", open(p, encoding="utf-8").read(), re.M) and slug not in names:
+            print(f"pinned, skipped: {m['name']}")
+            continue
         loaders = (LOADER,) if "/mods/" in p.replace("\\", "/") else ("minecraft", "iris", "optifine", "vanilla", LOADER)
         v = newest(m["mod-id"], loaders)
         if v and v["id"] != m["version"]:

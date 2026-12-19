@@ -1,0 +1,13 @@
+name = "Create: Flight Control"
+filename = "create_flight_control-neoforge-0.9.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IGVrnkhH/versions/H2LM8jVe/create_flight_control-neoforge-0.9.1.jar"
+hash-format = "sha512"
+hash = "1efadbc157dedf169151e64597b7c3a330d8c681e92dc1d4bec6a9bcfae562c78db9866f70ce6de32b45b3c45820bb7e886a6ecc2da6b1ec0a1beb546063c56f"
+
+[update]
+[update.modrinth]
+mod-id = "IGVrnkhH"
+version = "H2LM8jVe"

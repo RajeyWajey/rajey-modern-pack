@@ -2506,8 +2506,18 @@ hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-automated-logistics.pw.toml"
+hash = "39c088076ac598ef07bb287d525160504cb3f6aad61931a45beecd7cf4d9b7c2"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-compatability.pw.toml"
 hash = "d66f3ca71587c7ab8076f4a0154b0d3aa2f043c29c6373f2b8b2e5d6c3c3e91f"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
+hash = "1283aeb6a6a1c29a5918929e0865f02b21a05bd082977b48bfb8c2f599e1f62b"
 metafile = true
 
 [[files]]
@@ -2563,6 +2573,11 @@ metafile = true
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
+metafile = true
+
+[[files]]
+file = "mods/create-flight-control.pw.toml"
+hash = "eb189bb99bf89a6468090836a2323339d352f0b2e0a61944f6d23d072fe22ae7"
 metafile = true
 
 [[files]]
@@ -2628,6 +2643,11 @@ metafile = true
 [[files]]
 file = "mods/create-stuff-additions.pw.toml"
 hash = "2c28a5659c4087f347294560056d3cf81a92e0392d183316f8a0b5e058a8bde8"
+metafile = true
+
+[[files]]
+file = "mods/create-tracks-plus.pw.toml"
+hash = "7878f5b90b9a9b1a4e379b3249d4798076f3c13a2006d8c3c30ecd017e13cd78"
 metafile = true
 
 [[files]]
@@ -3247,7 +3267,7 @@ metafile = true
 
 [[files]]
 file = "mods/starwars-bb.pw.toml"
-hash = "29896193aa840988fe6afc7b61853e30740de235afe9597e99bba5b5a2706fe9"
+hash = "9c80184226a9dcaef89d630faafc3f721e9c61d3bb88df8183ffa427154e72b4"
 metafile = true
 
 [[files]]
@@ -3308,6 +3328,11 @@ metafile = true
 [[files]]
 file = "mods/trek.pw.toml"
 hash = "856519bd5d0f0736c86a2ebbc833b8499075be4b1d6613988f4e5104ba2d9a32"
+metafile = true
+
+[[files]]
+file = "mods/vs-hose-connectors.pw.toml"
+hash = "0050721a61ee8df8a9fa9b887e29d917911d41393a7022d2a90c3ea7c6073231"
 metafile = true
 
 [[files]]
