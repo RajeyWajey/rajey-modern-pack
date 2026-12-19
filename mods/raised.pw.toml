@@ -1,0 +1,13 @@
+name = "Raised"
+filename = "raised-neoforge-1.21.1-6.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nCQRBEiR/versions/zzdUbeoG/raised-neoforge-1.21.1-6.0.3.jar"
+hash-format = "sha512"
+hash = "d7f8e2f25f218f3a9cb83d77172825724728798d64122f42ab9080b26194a323d417b2ef3b4d9007e67a6bdde7d83bc7982f3d8cc3ba67b8a275d3b757da6ee6"
+
+[update]
+[update.modrinth]
+mod-id = "nCQRBEiR"
+version = "zzdUbeoG"

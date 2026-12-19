@@ -1,0 +1,13 @@
+name = "Cobblemon PokeNav"
+filename = "cobblenav-neoforge-2.4.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bI8Nt3uA/versions/BwQq5tch/cobblenav-neoforge-2.4.4.jar"
+hash-format = "sha512"
+hash = "7ccbe9607773b687280a97e7e9251bbfc8e3519f328221a3a2fb79857896383353d5b4e11693047b5485896ff2511eb43d149e337de127aa3fc8f1c0ce6d5537"
+
+[update]
+[update.modrinth]
+mod-id = "bI8Nt3uA"
+version = "BwQq5tch"

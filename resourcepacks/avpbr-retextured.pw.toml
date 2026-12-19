@@ -1,0 +1,13 @@
+name = "AVPBR Retextured"
+filename = "AVPBR Retextured R6.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7junW3B9/versions/JIDyERb2/AVPBR%20Retextured%20R6.zip"
+hash-format = "sha512"
+hash = "b050e00dd5efc2f8a8eb12006eb776bbea1202858b5668ca10c78012d9746db25df67c4826214ef5214027132da8aa4f7087b6cd4e3d926c51bc91c2d895762b"
+
+[update]
+[update.modrinth]
+mod-id = "7junW3B9"
+version = "JIDyERb2"

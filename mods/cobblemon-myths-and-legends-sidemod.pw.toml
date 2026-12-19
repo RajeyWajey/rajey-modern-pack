@@ -1,0 +1,13 @@
+name = "Myths and Legends [Cobblemon Sidemod]"
+filename = "MythsAndLegends-mc1.21.1-neoforge-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CaOWby9K/versions/75OjIJqi/MythsAndLegends-mc1.21.1-neoforge-2.0.0.jar"
+hash-format = "sha512"
+hash = "4c2441ca23d1c78add35c00271a086d6383dccb17ca4ac596da7e6271d5e08f8942270e24bce15d99a2371bc8f7c6a611eaa34045067d9cda1edecb08dc31180"
+
+[update]
+[update.modrinth]
+mod-id = "CaOWby9K"
+version = "75OjIJqi"

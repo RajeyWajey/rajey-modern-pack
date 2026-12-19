@@ -1,0 +1,13 @@
+name = "NeverEnoughAnimation"
+filename = "neverenoughanimations-1.21-1.0.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/pLx2zoH8/versions/sBcnbMoM/neverenoughanimations-1.21-1.0.4.jar"
+hash-format = "sha512"
+hash = "7db73a17af26784ab53836ea66646a9b605793f1056ba8229122ce771f6cc7062585456a14d0936687a9cd9828b614cf0ce4fee66d5f31fa39b0da5b43eb10fb"
+
+[update]
+[update.modrinth]
+mod-id = "pLx2zoH8"
+version = "sBcnbMoM"

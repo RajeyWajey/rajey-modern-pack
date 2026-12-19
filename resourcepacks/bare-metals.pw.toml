@@ -1,0 +1,13 @@
+name = "(Bare Bones X Create) Bare Metals"
+filename = "Bare Metals 1.4 1.20.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rdaRcO5E/versions/72u7WpX9/Bare%20Metals%201.4%201.20.1.zip"
+hash-format = "sha512"
+hash = "576adb4c63488f7ee4a1e9e49ae9857063005252dca81a54c52aad23fcb22bde96705702336f999f5d8b55651f69c015c51780d4d8af6501b233ff516f694521"
+
+[update]
+[update.modrinth]
+mod-id = "rdaRcO5E"
+version = "72u7WpX9"

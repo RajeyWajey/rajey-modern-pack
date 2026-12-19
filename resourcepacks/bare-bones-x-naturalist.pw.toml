@@ -1,0 +1,13 @@
+name = "Bare Bones x Naturalist"
+filename = "Bare Bones x Naturalist.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hXhdeikq/versions/1OjK5hc1/Bare%20Bones%20x%20Naturalist.zip"
+hash-format = "sha512"
+hash = "99e56c1228f7d85a95e06483dc02b05a4379002daa54466bf71e2e3ad7215eb9bf168be07f0b6c452a61278f8e778563c78fbbddc3dda113e9ba47f6ca9ab26f"
+
+[update]
+[update.modrinth]
+mod-id = "hXhdeikq"
+version = "1OjK5hc1"

@@ -1,0 +1,13 @@
+name = "Tom's Bare Storage - Ressource Pack"
+filename = "Tom's Bare Storage - 1.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/RFMYtfhF/versions/JlFgw6Td/Tom%27s%20Bare%20Storage%20-%201.0.0.zip"
+hash-format = "sha512"
+hash = "1c02f543f15cb16d1b329f52b8f578b256d94302a0aa06f457e2e496299b2ed702d0f29a4daa82ce25e23a7549088c15931bc603f753eee35b373f63cbc00d1a"
+
+[update]
+[update.modrinth]
+mod-id = "RFMYtfhF"
+version = "JlFgw6Td"

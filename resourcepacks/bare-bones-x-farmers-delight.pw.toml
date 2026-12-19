@@ -1,0 +1,13 @@
+name = "Bare Bones x Farmer's Delight"
+filename = "\u00a7eBare Delights\u00a70 \u00a78[v2.0]\u00a70.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MTiNlPZG/versions/At6IOY3f/%C2%A7eBare%20Delights%C2%A70%20%C2%A78%5Bv2.0%5D%C2%A70.zip"
+hash-format = "sha512"
+hash = "139290e1c6399041b503fc390584f9ab21e365ac4384edd0560cdf17dc7b3e87f4f354c8411fe213dd97187f5fc996e22cc92f4b409bed4303d6a8ff4256002a"
+
+[update]
+[update.modrinth]
+mod-id = "MTiNlPZG"
+version = "At6IOY3f"

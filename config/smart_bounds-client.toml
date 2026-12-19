@@ -1,0 +1,12 @@
+#Each option enables the smaller render bounds of one Create block.
+#Turn one off if something from that block disappears while still on screen. Changes apply to blocks loaded afterwards.
+mechanicalArms = true
+belts = true
+chainConveyors = true
+factoryPanels = true
+frogports = true
+psiAndDeployers = true
+rollers = true
+ejectors = true
+tracks = true
+schematicannons = true

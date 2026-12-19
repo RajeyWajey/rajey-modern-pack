@@ -1,0 +1,13 @@
+name = "Bare Bones X Waystones"
+filename = "Bare Bones x Waystones.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/EOIoUIdi/versions/Qi1UyHsB/Bare%20Bones%20x%20Waystones.zip"
+hash-format = "sha512"
+hash = "d59f260f554842c34607b5fa48f066d563b4dec3868ef2450bf140f77c371373286aa8dd084b158dbd1efd1660437f8fea6d734b4dba369089b6e412c589c110"
+
+[update]
+[update.modrinth]
+mod-id = "EOIoUIdi"
+version = "Qi1UyHsB"

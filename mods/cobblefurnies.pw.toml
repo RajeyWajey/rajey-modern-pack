@@ -1,0 +1,13 @@
+name = "CobbleFurnies"
+filename = "CobbleFurnies-NeoForge-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AXY1OO9m/versions/DF2yOg9I/CobbleFurnies-NeoForge-1.21.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "eab09e1beaa949e559790fa2b38db327f31a7bb3123322449bd18a1a5cb4e7e1650cfde001899148c3d67f050483109146a7b7e0a1c0196558518de8c5f0dd23"
+
+[update]
+[update.modrinth]
+mod-id = "AXY1OO9m"
+version = "DF2yOg9I"

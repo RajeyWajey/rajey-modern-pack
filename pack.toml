@@ -1,0 +1,13 @@
+name = "Rajey Modern"
+author = "RajeyWajey"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "82d46c903eaacc711b2d8966417b0c79529b9d92b5911d2b1317180a4033d27c"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

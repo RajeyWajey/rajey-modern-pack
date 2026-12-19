@@ -1,0 +1,13 @@
+name = "Gray's 3D items"
+filename = "Grays 3D items v1.2 .zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AhF7fLYt/versions/veQVMvPQ/Grays%203D%20items%20v1.2%20.zip"
+hash-format = "sha512"
+hash = "741da0664dc85efa473636968106adebe9de0acbe38bc9231fcbeef3ea08d25d9f726a419710a004d1c047ef7988c169e3b889f40e17fbe90753b73e8a9ae127"
+
+[update]
+[update.modrinth]
+mod-id = "AhF7fLYt"
+version = "veQVMvPQ"
