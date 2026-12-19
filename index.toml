@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/DistantHorizons.toml"
-hash = "dfa09ba4ac5f85f670d70db45b1620aa6d7b85ee9529d362b4a7132cb8690cdd"
-
-[[files]]
 file = "config/Mekanism/client.toml"
 hash = "d6f8dfb6ac313566736773e428a754e37b14302a872a6647629aa74ef6a4eca7"
 
@@ -3333,6 +3329,62 @@ hash = "165466fe8e528309d95875396f2a5e13c0bab7bcb0c1134d1fd5f3a935d488f5"
 metafile = true
 
 [[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/immersiveengineering/neoforge/biome_modifier/deep_nickel.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/immersiveengineering/neoforge/biome_modifier/lead.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/immersiveengineering/neoforge/biome_modifier/nickel.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/immersiveengineering/neoforge/biome_modifier/silver.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/immersiveengineering/neoforge/biome_modifier/uranium.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_lead.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_tin.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_uranium.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/modern_industrialization/neoforge/biome_modifier/ore_generator_lead.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/modern_industrialization/neoforge/biome_modifier/ore_generator_tin.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/modern_industrialization/neoforge/biome_modifier/ore_generator_uranium.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/oritech/neoforge/biome_modifier/ore_nickel.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/data/oritech/neoforge/biome_modifier/ore_platinum.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "moonlight-global-datapacks/rajey-single-ores/pack.mcmeta"
+hash = "4d157242065f89adaa91d88eb3282c4c1a66ff694e83bfe39acf259fe73aeefc"
+
+[[files]]
 file = "options.txt"
 hash = "ed00c814f3af677e8b23cc09c26def630072109237b0947aca4e8bb56839bc8e"
 preserve = true
@@ -3454,34 +3506,4 @@ metafile = true
 [[files]]
 file = "shaderpacks/super-duper-vanilla.pw.toml"
 hash = "11c9cf13ce20ae3302adad3929611bada16038e2ff669134c0c25ffeb7e50216"
-metafile = true
-
-[[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "315a632374a378e817faf51f33b25f15abd369bd1e9125af2371ba348b8e6bbe"
-metafile = true
-
-[[files]]
-file = "mods/forgified-fabric-api.pw.toml"
-hash = "d64a2fcd62fc15278daecea1609289575c9b2fb252827a80a1e0a4c4cfecdb16"
-metafile = true
-
-[[files]]
-file = "mods/roxy.pw.toml"
-hash = "54c959e27a2e5c4c0cf7b23a7267ce8abc39ec825e78f61e99b1d7a5cafe72c6"
-metafile = true
-
-[[files]]
-file = "mods/voxy.pw.toml"
-hash = "98988e63129015708519eb61f6552fd95f4fb5b5d7384bbb47fbd15c82e616b6"
-metafile = true
-
-[[files]]
-file = "mods/voxy-fog-addon-neoforge.pw.toml"
-hash = "5c8dc4a2c2080c5016c0793eeec48e79564ea690c55a151c3bc7548ddb6189f1"
-metafile = true
-
-[[files]]
-file = "mods/voxy-seedgen.pw.toml"
-hash = "85cab33cd0f3eda3717a0309c486e9cfc45c53bc7f8fbb5089566bc50d581e79"
 metafile = true
