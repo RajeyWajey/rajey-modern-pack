@@ -1,0 +1,13 @@
+name = "Modern Industrialization"
+filename = "Modern-Industrialization-2.5.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gov5Dboq/versions/RlOkEiCK/Modern-Industrialization-2.5.14.jar"
+hash-format = "sha512"
+hash = "ab556b0a3c393b636acda387fbfcb24e69a759dc20f23300d448ec8ad9d0c840567ce2009a5a48a85bfee9959ca29f3df53c4802f50ee9934550f2a4b507ff5a"
+
+[update]
+[update.modrinth]
+mod-id = "Gov5Dboq"
+version = "RlOkEiCK"
