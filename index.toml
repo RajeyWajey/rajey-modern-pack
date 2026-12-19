@@ -2826,11 +2826,6 @@ hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
-metafile = true
-
-[[files]]
 file = "mods/dragonlib.pw.toml"
 hash = "7c811f8e9168cabfadc3a37cd995a5faf25962032d86f85e49a30b635da76b76"
 metafile = true
@@ -2883,6 +2878,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/forgified-fabric-api.pw.toml"
+hash = "711a35492259fd68c31fb6a1d0236c05a1c0b882266b4a5489c6c6e75de8bb25"
 metafile = true
 
 [[files]]
@@ -3241,6 +3241,11 @@ hash = "0ca4e4a6dc001eb5fb81d1817cb8b209e86cb8541a77f6e1de23d92a0e20f45c"
 metafile = true
 
 [[files]]
+file = "mods/roxy.pw.toml"
+hash = "80b7a22b088aa75720dcd25ce6f71400c4605bd9e63aed1bc6eaceaef73e5cc1"
+metafile = true
+
+[[files]]
 file = "mods/runes.pw.toml"
 hash = "05c5359a4419b39c0e72c2693f0cda3bc5959520fe42b348d3bd701384491aef"
 metafile = true
@@ -3378,6 +3383,21 @@ metafile = true
 [[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
+metafile = true
+
+[[files]]
+file = "mods/voxy-fog-addon-neoforge.pw.toml"
+hash = "4391407b29828ba6f2e5b5be5044c61abdbe8722c78c4d4ab147f8f6b401ad71"
+metafile = true
+
+[[files]]
+file = "mods/voxy-seedgen.pw.toml"
+hash = "f032b6fd1e8892b560c0eb1e578f9fd201fede6f70e5f62aa11ab978def50e64"
+metafile = true
+
+[[files]]
+file = "mods/voxy.pw.toml"
+hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
 metafile = true
 
 [[files]]
