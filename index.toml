@@ -45,10 +45,6 @@ file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
 [[files]]
-file = "config/accessories.json5"
-hash = "b9f6a56acdb02a286de9aa06578dac5485656fb476adc819fb3c63dd49ad0785"
-
-[[files]]
 file = "config/addonslib-common.toml"
 hash = "d041026e6112bde28569652e819b0a945503a1b07c7e547e516a20917bae1118"
 
@@ -689,10 +685,6 @@ file = "config/biomesoplenty/generation.toml"
 hash = "428c8be557854161e82b21b5654d2865b9b0c53bba969f20398568f94d4ae030"
 
 [[files]]
-file = "config/capture_xp.json"
-hash = "e366ad9e6bec059e8fa8a6f2b2fa6b42fc1c82ac2199abc44b4313e5aedeb81b"
-
-[[files]]
 file = "config/cardinal-components-api.properties"
 hash = "8d3ae8c9240fc60475fbb98a87b7e2e0874703b173a449fb346fb0857ada7bba"
 
@@ -711,38 +703,6 @@ hash = "bf5f00ef61bf3fda42349574c6fa292568dca0560fb3ea63dd9a7d8d0c829f56"
 [[files]]
 file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
-
-[[files]]
-file = "config/cobbledollars/client.json"
-hash = "7f772dbb3202da636736ea98587e32da7b4755cde1ec86917d56070c296cea8c"
-
-[[files]]
-file = "config/cobbledollars/common.json"
-hash = "88a6165ef22629967fccfb1610619a5865bdb1d71b55023180629f5da4550a7b"
-
-[[files]]
-file = "config/cobbledollars/default_bank.json"
-hash = "fabb3a4028b6618f4fc1e1957368646920778da625141ac6c39284e879e9a894"
-
-[[files]]
-file = "config/cobbledollars/default_shop.json"
-hash = "79841608035b5d1bef1c633ca691ede254fef7f7d11ba83647b59784429b2595"
-
-[[files]]
-file = "config/cobblemon/main.json"
-hash = "a9a7f48d26ef6af54e457d6cb6b5c432249d12cbeb1afd7514d0745184a211bd"
-
-[[files]]
-file = "config/cobblemonintegrations-common.toml"
-hash = "9e715f5a2091c55911673d47d1e7182c4cef91d8eaea95e7d9114654ffe721a5"
-
-[[files]]
-file = "config/cobblenav/client-config.json"
-hash = "e59c8d1afe6c60a3cdf7957527c485353c14fec1cf6386a3a1e456fa35fbba55"
-
-[[files]]
-file = "config/cobblenav/server-config.json"
-hash = "cf763c46eede86b9897daacd6d12f99cbd9e0576dc696e6521b58d797656e6fe"
 
 [[files]]
 file = "config/comforts-common.toml"
@@ -1130,7 +1090,7 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "a8d4beab769d9a7fb57062a420341651aa14c02bf7c7e482f02e6e2882821f64"
+hash = "5f2d6ee2c8231e99e8e52b01d6b3acd930f68b92944a0aceff2c6bd38dc38a56"
 
 [[files]]
 file = "config/jade/sort-order.json"
@@ -1289,14 +1249,6 @@ file = "config/lithostitched.json"
 hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 
 [[files]]
-file = "config/mega_showdown-common.toml"
-hash = "90c14e17ff98a33c90bd8adeb29a533bbeffb80e78ff8eea2df96cd92ab646a3"
-
-[[files]]
-file = "config/mega_showdown/config.json"
-hash = "561a929b28f46c14e1c4e60f98ac45f715620950643797d35f2d8aa3ba1a26b6"
-
-[[files]]
 file = "config/mezz_config/client/default/settings.ini"
 hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
 
@@ -1319,10 +1271,6 @@ hash = "f0ec85ee0ec69f807cf24ecc7be79a996ec57e67f2a860e6f084b2b9118a6a17"
 [[files]]
 file = "config/moonlight-common.toml"
 hash = "a6d5e783dc1469e925d4cf62f17a94ee2dff4ff025d9ed9e61b129581019cdf3"
-
-[[files]]
-file = "config/more_cobblemon_tweaks.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/moreculling.toml"
@@ -1457,14 +1405,6 @@ file = "config/raised.json"
 hash = "3d07247984955ab36290f7bd6dcfb5511c780595e694153df7b80776d2d1b026"
 
 [[files]]
-file = "config/rctmod-client.toml"
-hash = "fea22def4a675a7bda428aeced4e5724aa4080fec6b01f2432afa4d18fbb13a2"
-
-[[files]]
-file = "config/rctmod-server.toml"
-hash = "41220e972533210199ddfa657c1fbeba36055d15183da50b247b744d36a6c482"
-
-[[files]]
 file = "config/refinedstorage-common.toml"
 hash = "c38a69c5cd880b65a8ced917904ea08373a559f7ec67cf548ce16b224e2ec13c"
 
@@ -1539,30 +1479,6 @@ hash = "4e7ff94966f5694fc27eefa40b9ac44da666b7c335b465a2255b4b9ecdd0e15b"
 [[files]]
 file = "config/simplebackups-server.toml"
 hash = "fb5ea0772bce767c93b7024027f87ad4461c46422f323cf8530fb09e4d32b174"
-
-[[files]]
-file = "config/simpletms/main.json"
-hash = "2674c3a99db072e2119929df5f603cf2eeee905986365bff9fa580dd66e1ffde"
-
-[[files]]
-file = "config/simpletms/moves/default_tm_moves.json"
-hash = "67ef3d542df3529bca27b74d202960322a78125b158ef40b011173cdad19ba64"
-
-[[files]]
-file = "config/simpletms/moves/default_tr_moves.json"
-hash = "67ef3d542df3529bca27b74d202960322a78125b158ef40b011173cdad19ba64"
-
-[[files]]
-file = "config/simpletms/moves/excluded_moves_from_blank_learning.json"
-hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
-
-[[files]]
-file = "config/simpletms/moves/excluded_moves_from_pokemon_drops.json"
-hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
-
-[[files]]
-file = "config/simpletms/moves/excluded_moves_from_tmtr_learning.json"
-hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/simulated-client.toml"
@@ -1727,10 +1643,6 @@ hash = "eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d"
 [[files]]
 file = "config/test-config.json"
 hash = "19c0f10bf7e0d767f7861e9c561b7d0227da826996387cd59058df1eca61190f"
-
-[[files]]
-file = "config/tim_core.json"
-hash = "78ee7757eb661e26a75e56299fe57ed6486ebd7447f20cea4e3455627175139d"
 
 [[files]]
 file = "config/toms_storage-common.toml"
@@ -2426,11 +2338,6 @@ file = "mods/Astral_1.8.2_1.21.1_NeoForge.jar"
 hash = "ca3deee60e1323ebcfc91be5f4941a91cf6010601ac281dd723cdbd91285abd5"
 
 [[files]]
-file = "mods/accessories.pw.toml"
-hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
-metafile = true
-
-[[files]]
 file = "mods/addonslib.pw.toml"
 hash = "487344fb90cd5c294e8b6e8922ce7cfd436d78b1b8880b5029046aa419d5d277"
 metafile = true
@@ -2478,11 +2385,6 @@ metafile = true
 [[files]]
 file = "mods/arsenal-rpg-series.pw.toml"
 hash = "4dd0f3a3980d883254e550b4d98aa9f13dae45a8113e67565ff62786e0172c12"
-metafile = true
-
-[[files]]
-file = "mods/asymmetric-battles-api.pw.toml"
-hash = "b6829011f16779a4a6475c05383d05f7f6159244284a2ff4bfcd53241ab86107"
 metafile = true
 
 [[files]]
@@ -2571,68 +2473,8 @@ hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
-file = "mods/cobbledollars.pw.toml"
-hash = "d06294493a8ca46bac5fffdcfcd0b7e76585c2795bfa4616f2e167a623e32566"
-metafile = true
-
-[[files]]
-file = "mods/cobblefurnies.pw.toml"
-hash = "57f7ff250350f50564cd94a207449e294031feff9cd72aee948ec3846544ae8b"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-capture-xp.pw.toml"
-hash = "ea90ecdd3906af5a4707df5ae1ad368ffb8fb627d59bad86f5ca58f7eaa696ea"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-integrations.pw.toml"
-hash = "0edbc8027e392fafe68235cf837d3b1a2aa3e553499bfdd2ff9e70dfe251cb16"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-mega-showdown.pw.toml"
-hash = "12b3c670c0edac54c72454005459693bc1f6ca6ee540397b73c053e981046b40"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-myths-and-legends-sidemod.pw.toml"
-hash = "3358a5c6741974028c9358fbde31918d80afe9edd0b871a063a148b29f3ba597"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-pokenav.pw.toml"
-hash = "d5be678632200ab65abf2f2fb39ba46245cf8a7e797f85edec27d2506ff6d00d"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-tim-core.pw.toml"
-hash = "c50f06c8f659a258982ce807abc654fe6e02f057a8b62adf6191c538b509dd97"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon.pw.toml"
-hash = "63338ce7e20f31e1aef44bf82ea0377dc66ae2dfc5724ad4617e5212e09235e0"
-metafile = true
-
-[[files]]
-file = "mods/cobblemonraiddens.pw.toml"
-hash = "c83637c639b58603640578485191b240cee536a6e4f2d2be2567eb6eaa32a88f"
-metafile = true
-
-[[files]]
-file = "mods/cobbreeding.pw.toml"
-hash = "aa8f86c0deec2e5ff6a20360be15748c5281faaa0acf45f15044eff42f182ad9"
-metafile = true
-
-[[files]]
 file = "mods/comforts.pw.toml"
 hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
-metafile = true
-
-[[files]]
-file = "mods/complete-cobblemon-collection-myths-and-legends-compat.pw.toml"
-hash = "504e1c016abd88c7c2a3420aa9250476c81cbf6bec4b94accfac2eddd2dfe008"
 metafile = true
 
 [[files]]
@@ -2976,11 +2818,6 @@ hash = "0546b1ffff8f721de68cf4e8963390b37de255d9c117bbb0370ae645e68839ca"
 metafile = true
 
 [[files]]
-file = "mods/legendary-monuments.pw.toml"
-hash = "df45b7ccfbb50f10c9cc5e32d5ea6020346c45c5ebbc89ff5159f390bd5d7960"
-metafile = true
-
-[[files]]
 file = "mods/libipn.pw.toml"
 hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
 metafile = true
@@ -3086,11 +2923,6 @@ hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
 
 [[files]]
-file = "mods/more-cobblemon-tweaks.pw.toml"
-hash = "43ae00dbd444da61f5846fd96c9da0a715b7244652e26a20a268c78dd046fd16"
-metafile = true
-
-[[files]]
 file = "mods/moreculling.pw.toml"
 hash = "e484cc8f8f03940addbb053b09e9efd2804785d95240719b81393942eb3883d3"
 metafile = true
@@ -3113,11 +2945,6 @@ metafile = true
 [[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
-metafile = true
-
-[[files]]
-file = "mods/navas-zamega.pw.toml"
-hash = "0f1148ea2b643d8999ba0e96b62171e4925470518d874f9f13e213affaf4e968"
 metafile = true
 
 [[files]]
@@ -3188,16 +3015,6 @@ metafile = true
 [[files]]
 file = "mods/ranged-weapon-api.pw.toml"
 hash = "0a7c847cf1bacf6b9756f348a05271c6ff57fad00d1f9d2991ea302f8453340b"
-metafile = true
-
-[[files]]
-file = "mods/rctapi.pw.toml"
-hash = "4ac89f2474b142c47025cce9795bd459e47a2c403c1290cea4e5ac7287652815"
-metafile = true
-
-[[files]]
-file = "mods/rctmod.pw.toml"
-hash = "6e7c889a77e6b8fdee92bc90be6a2d0bd902250ea23ac9122c3d538abb6080af"
 metafile = true
 
 [[files]]
@@ -3437,7 +3254,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "69c4a184c8eabea169f3c302696509343ec783984f89e8e9ae3b0540693f6b66"
+hash = "ed00c814f3af677e8b23cc09c26def630072109237b0947aca4e8bb56839bc8e"
 preserve = true
 
 [[files]]
@@ -3495,23 +3312,8 @@ hash = "57b238f6fc420c78095591eda3739c38fee2706e5f8554a218ce0a4e4eea7f03"
 metafile = true
 
 [[files]]
-file = "resourcepacks/cobblemon-box-wallpapers.pw.toml"
-hash = "967c89050e91aff77e89fa881f3edaaf976b8fed6d2941bca3a1a9a5421dff1c"
-metafile = true
-
-[[files]]
-file = "resourcepacks/cobbletowns-continued.pw.toml"
-hash = "94b3a58ba5e535a8ce00ecdc69ce435e27a2eb241ed98d7d03cea57b92545bfb"
-metafile = true
-
-[[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
 hash = "742f4b07528ec106652d911587cc261a8f1a9d9c1fb1fa378058185a5f2f9ca9"
-metafile = true
-
-[[files]]
-file = "resourcepacks/genomons.pw.toml"
-hash = "afe384a511ce9a09b57e9ad26225e99cd3ba2f704894caac10f2fbd1e12aaf56"
 metafile = true
 
 [[files]]

@@ -1,6 +1,6 @@
 # Rajey Modern
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · Create, Cobblemon & Airships.
+Minecraft 1.21.1 · NeoForge 21.1.268 · Create, tech & automation, airships, RPG and magic.
 
 ## Join (first time, about 10 minutes)
 
