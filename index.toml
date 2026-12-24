@@ -1601,10 +1601,6 @@ file = "config/spell_power/attributes.json"
 hash = "f5e5822264d59aa4775f9599db59e293e8d01436e716b7e16f0c29b37dd29830"
 
 [[files]]
-file = "config/ssrd-common.toml"
-hash = "f02c4f19736ba21f48c0100128ad3208d2cec4e2fae2fa52b3a3b8639cc69c3c"
-
-[[files]]
 file = "config/stellaris-config.json"
 hash = "e5b4aeac857b0286a978cd5627ecb3c32f5665666d59bda5573085434f9f7e53"
 
@@ -3290,11 +3286,6 @@ metafile = true
 [[files]]
 file = "mods/spell-power.pw.toml"
 hash = "cc1491f8817a246d40d0222999788e8b3b442474e2c862637e1ef654997f3826"
-metafile = true
-
-[[files]]
-file = "mods/ssrd.pw.toml"
-hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
 metafile = true
 
 [[files]]
