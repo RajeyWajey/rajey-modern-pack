@@ -3135,6 +3135,14 @@ file = "mods/rajey-chainfix-1.0.0.jar"
 hash = "82b26c71f09556997d415e999384ab0526185f3620fa304099ea409ba5bfe53c"
 
 [[files]]
+file = "mods/rajey-keyfix-1.0.0.jar"
+hash = "eaf03ea8cf5af80b6e56dc12b4c46b642b11eb754f76c469304b9283922dd047"
+
+[[files]]
+file = "mods/rajey-texfix-1.0.0.jar"
+hash = "a2c40dcd81b5292a6072bbbf1e3b93f7976d624411bb838dc370bf6a4342bad8"
+
+[[files]]
 file = "mods/ranged-weapon-api.pw.toml"
 hash = "0a7c847cf1bacf6b9756f348a05271c6ff57fad00d1f9d2991ea302f8453340b"
 metafile = true
