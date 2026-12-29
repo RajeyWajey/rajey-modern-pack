@@ -1621,14 +1621,6 @@ file = "config/suppsquared-common.toml"
 hash = "a3440b61fdcd1dabfd525863005b3da7b281aab793a9a15ffa94d69b34f46449"
 
 [[files]]
-file = "config/swbb-client.properties"
-hash = "893d7f5ee1c66619804524988ae0072c34769fcca34bcf3e3d77295dcd532e6b"
-
-[[files]]
-file = "config/swbb.properties"
-hash = "6131d3a347e25f73306d722a72a32b0405502c5672efae7501b1b4a37a44d71a"
-
-[[files]]
 file = "config/tectonic.json"
 hash = "f8159cd49fec4f6faefa98cff420db36861d71bba7aaa0a55c898b860da75f09"
 
@@ -3127,10 +3119,6 @@ hash = "f14af422c1c8e8588005186c59eefb0a534cd98a0dfe4c61fd63dcb8847cb0d8"
 metafile = true
 
 [[files]]
-file = "mods/rajey-chainfix-1.0.0.jar"
-hash = "82b26c71f09556997d415e999384ab0526185f3620fa304099ea409ba5bfe53c"
-
-[[files]]
 file = "mods/rajey-keyfix-1.0.0.jar"
 hash = "eaf03ea8cf5af80b6e56dc12b4c46b642b11eb754f76c469304b9283922dd047"
 
@@ -3286,11 +3274,6 @@ metafile = true
 [[files]]
 file = "mods/spell-power.pw.toml"
 hash = "cc1491f8817a246d40d0222999788e8b3b442474e2c862637e1ef654997f3826"
-metafile = true
-
-[[files]]
-file = "mods/starwars-bb.pw.toml"
-hash = "9c80184226a9dcaef89d630faafc3f721e9c61d3bb88df8183ffa427154e72b4"
 metafile = true
 
 [[files]]
