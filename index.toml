@@ -3127,6 +3127,10 @@ file = "mods/rajey-texfix-1.0.0.jar"
 hash = "a2c40dcd81b5292a6072bbbf1e3b93f7976d624411bb838dc370bf6a4342bad8"
 
 [[files]]
+file = "mods/rajey-wefix-1.0.0.jar"
+hash = "f94e81c9300ecf3e60cfb417caafbcd4cfe9db8a02ba8567de3bd2a607bc633e"
+
+[[files]]
 file = "mods/ranged-weapon-api.pw.toml"
 hash = "0a7c847cf1bacf6b9756f348a05271c6ff57fad00d1f9d2991ea302f8453340b"
 metafile = true
