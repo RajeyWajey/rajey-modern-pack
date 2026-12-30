@@ -1302,7 +1302,7 @@ hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
 
 [[files]]
 file = "config/neverenoughanimations-client.toml"
-hash = "9ec84271dc1c747e47a61a8d0cc61f7eb526c5ae7cd0d80cf253353f59022ab3"
+hash = "ed589ff49a21a2a16a7676d93c44655f5a88eb9d6078a0c7725a3fb33c334d34"
 
 [[files]]
 file = "config/notenoughanimations.json"
