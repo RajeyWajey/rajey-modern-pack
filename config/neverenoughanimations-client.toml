@@ -32,4 +32,4 @@ openingAnimationTime = 90
 openingAnimationCurve = "SINE_OUT"
 #Add class names (works with * at the end) which should be blacklisted from any animations.
 #This is used to prevent visual issues with certain mods.
-guiAnimationBlacklist = ["gregtech.*", "com.cleanroommc.modularui.*"]
+guiAnimationBlacklist = ["gregtech.*", "com.cleanroommc.modularui.*", "com.simibubi.create.*"]
